@@ -1,0 +1,12 @@
+.ico{width:1.25em;height:1.25em;vertical-align:-.28em}
+#welcome{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:radial-gradient(circle,#FFFCF4,#F9E7A5 70%,#e9cf85);text-align:center;overflow:hidden}
+.wbox{display:flex;flex-direction:column;align-items:center;max-height:100dvh;padding:8px}.wbox h1{font-size:clamp(1.5rem,min(6vw,8vh),3.4rem);margin:4px}
+.wbox img{height:min(46dvh,80vw,380px);animation:wb 3s ease-in-out infinite;transform-origin:50% 93%}@keyframes wb{50%{scale:1.02 .98}}
+.floaty i{position:absolute;left:calc(6% + var(--i)*16.5%);top:calc(12% + 66%*var(--i)/6);animation:wf 5s ease-in-out infinite;animation-delay:calc(var(--i)*-1s);z-index:-1;opacity:.8}.floaty .art{width:clamp(36px,7vw,70px);height:auto}@keyframes wf{50%{translate:0 -18px}}
+#tutorial{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:#5b412b77}#tutorial[hidden]{display:none}#tutorial .card{max-width:320px;text-align:center;margin:12px}
+#panel.enter{animation:pin .35s ease-out}@keyframes pin{from{opacity:0;translate:20px 0}}
+#say{position:absolute;left:12%;bottom:34%;max-width:22%;z-index:650;background:#FFFCF4;border:2px solid var(--cafe);border-radius:18px;padding:4px 10px;font-size:max(11px,1.6cqw);opacity:0;pointer-events:none;transition:opacity .4s}#say.on{opacity:1}
+label{display:block;font-weight:700}input[type=range]{width:100%;accent-color:var(--cafe)}.file{border:2px solid var(--cafe);border-radius:18px;padding:8px;background:var(--mant);cursor:pointer}.file input{width:100%;font-size:11px}
+.paused *{animation-play-state:paused!important}
+#scene{isolation:isolate}
+.floaty i{left:8%;top:calc(8% + var(--i)*27%)}.floaty i:nth-child(n+4){left:auto;right:8%;top:calc(8% + (var(--i) - 3)*27%)}

@@ -1,0 +1,13 @@
+#hud{max-width:none}#hud strong{font-size:1.15rem;text-shadow:0 2px 0 var(--mant)}
+.chip{display:flex;align-items:center;gap:7px;background:linear-gradient(#fff,var(--mant));border:2px solid var(--cafe);border-radius:30px;padding:5px 14px;font-weight:800;box-shadow:0 4px 0 var(--cafe),inset 0 2px 0 #fff}
+.chip progress{width:80px;height:10px}
+#decos{display:none}#furn{position:absolute;inset:0;pointer-events:none}
+.f{position:absolute;aspect-ratio:1;translate:-50% -92%;filter:drop-shadow(0 6px 4px #2a160866)}.furni{display:block;width:100%;height:100%}
+#pet{left:11.5%;width:21%;bottom:3.4%;z-index:500}#people{z-index:510}#hots{z-index:600}#air{z-index:700}
+.editing #furn{z-index:800}.editing .f{pointer-events:auto;cursor:grab;touch-action:none;outline:2px dashed #FFFCF4aa}.f.ghost{opacity:.7;outline-color:#FFD166}
+#light{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 29% 20%,#ffe9a840,transparent 22%),radial-gradient(circle at 71% 20%,#ffe9a840,transparent 22%),radial-gradient(ellipse at 50% 45%,transparent 55%,#2a160855)}
+.card .furni{width:76px;height:76px;margin:auto}.sw{display:block;height:60px;border-radius:14px;border:2px solid var(--cafe)}
+.tabs button{font-size:12px;padding:4px 9px}
+@media(min-width:1100px){#app{display:flex;gap:12px}#scroll{flex:1;min-width:0}
+#panel,#panel.kit{position:static;flex:none;width:340px;height:100%;max-height:100%}#panel[hidden]{display:block;visibility:hidden}}
+.f:has(svg[viewBox="0 46 100 50"]){aspect-ratio:2}

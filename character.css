@@ -1,0 +1,18 @@
+#heroBox{display:none}
+#pet{position:absolute;left:10%;bottom:8.9%;width:24%;aspect-ratio:1;padding:0;margin:0;background:none;border:0;box-shadow:none;clip-path:inset(10% 5% 0 5%);container-type:inline-size}
+#pet:hover,#pet:active{transform:none;box-shadow:none}#pet:focus-visible{outline:3px solid #FFFCF4;outline-offset:-10cqw}
+#pet::before{content:"";position:absolute;left:18%;right:18%;bottom:3%;height:9%;border-radius:50%;background:#3b241455;filter:blur(3px)}
+.sway{position:absolute;inset:0;transform-origin:50% 93%;animation:sway 6s ease-in-out infinite}
+.sway img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .35s;transform-origin:50% 93%;animation:breath 3s ease-in-out infinite}.sway img.on{opacity:1}
+@keyframes sway{25%{rotate:1.2deg}75%{rotate:-1.2deg}}@keyframes breath{50%{scale:1.018 .982}}
+[data-pose=feliz] .sway,[data-pose=celebrando] .sway{animation:hop .6s ease-in-out infinite}[data-pose=sorprendido] .sway{animation:hop .5s 1}
+[data-pose=cocinando] .sway,[data-pose=decorando] .sway,[data-pose=comiendo] .sway{animation:sway .9s ease-in-out infinite}
+[data-pose=dormido] .sway,[data-pose=descansando] .sway{animation:none}[data-pose=dormido] img,[data-pose=descansando] img{animation-duration:5s}
+@keyframes hop{50%{translate:0 -9%}}
+#pet em{position:absolute;right:12%;top:30%;font:700 9cqw sans-serif;color:#FFFCF4;text-shadow:0 1px 3px #000;opacity:0}[data-pose=dormido] em{animation:zz 2.5s infinite}@keyframes zz{40%{opacity:1}100%{translate:10px -25px}}
+#pet.walking{animation:walk 7s ease-in-out}
+.cli svg:not(.art){animation:bob 2.4s ease-in-out infinite;transform-origin:50% 100%}.cli:nth-child(2) svg{animation-delay:-.8s}.cli:nth-child(3) svg{animation-delay:-1.6s}@keyframes bob{50%{scale:1.03 .96}}
+.cli b .art{animation:none}.cli.apurado{animation:shake .5s infinite}@keyframes shake{50%{translate:4px 0}}
+.cli.bye{animation:bye 1.6s ease-in forwards;pointer-events:none}@keyframes bye{30%{translate:0 -18px}100%{translate:200% 0;opacity:0}}
+.coin{position:fixed;z-index:4;font-size:22px;pointer-events:none;animation:coin .9s ease-in both}@keyframes coin{50%{translate:30px -60px}100%{translate:var(--x) var(--y);scale:.6;opacity:.2}}
+.hoja{transform-box:fill-box;transform-origin:50% 100%;animation:leaf 4s ease-in-out infinite}@keyframes leaf{50%{rotate:3deg}}

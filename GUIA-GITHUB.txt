@@ -1,0 +1,8 @@
+1. Crea un repositorio público en github.com (ej. sweet-bakery).
+2. Descomprime este ZIP. Sube todos los archivos y la carpeta assets a la raíz del repositorio. index.html debe quedar en la raíz.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abre la URL que GitHub muestra en Pages, en Chrome del celular. Gira el celular.
+5. Menú de tres puntos > Añadir a pantalla de inicio / Instalar aplicación (según Chrome).
+6. Abre una vez con internet y espera a que cargue. Luego prueba sin conexión.
+7. Para trasladar tu partida: exporta JSON desde Ajustes en PC e importa en el juego web. No publiques ese JSON.
+Proyecto fan no oficial. No publiques recursos de terceros sin los permisos necesarios.

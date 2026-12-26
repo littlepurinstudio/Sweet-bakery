@@ -1,0 +1,10 @@
+/* Landscape touch layout; desktop rules remain unchanged. */
+@media (orientation:landscape) and (max-height:600px) and (pointer:coarse){
+body{padding: max(4px,env(safe-area-inset-top)) max(5px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))}
+#hud{gap:4px;margin-bottom:4px;font-size:12px}#hud strong{font-size:14px}.chip{padding:3px 8px;gap:4px;box-shadow:0 2px 0 var(--cafe)}.chip progress{width:45px}#hud button{padding:4px 8px;margin:0}
+#app{display:flex;gap:5px}#scroll{flex:1;min-width:0;justify-content:safe center}#scene{width:min(100cqw,154.5cqh);border-radius:12px}
+#panel,#panel.kit{position:static;flex:none;width:clamp(210px,38vw,330px);height:100%;max-height:100%;padding:8px;border-radius:14px;overflow:auto}#panel[hidden]{display:none;visibility:hidden}#panel:not([hidden]){visibility:visible}#panel .grid{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:6px}#panel .card{padding:8px}#panel button{min-height:36px;padding:5px 9px}#panel h1{font-size:1.25rem}#panel h2{font-size:1.1rem;margin:6px 0}.hot span{font-size:10px;padding:0 3px;bottom:-3px}.wbox img{height:min(44dvh,220px)}#tutorial .card{max-height:90dvh;overflow:auto}
+}
+@media (orientation:portrait) and (pointer:coarse){#rotate-tip{display:block}}
+#rotate-tip{position:fixed;z-index:40;top:env(safe-area-inset-top,0px);left:50%;transform:translateX(-50%);background:#fff5dc;border:1px solid #9b7653;border-radius:12px;padding:5px 10px;font-size:12px;white-space:nowrap;pointer-events:none;display:none}
+@media (orientation:portrait) and (pointer:coarse){#rotate-tip{display:block}}
